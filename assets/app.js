@@ -233,7 +233,7 @@ function renderTokens() {
 // ---------- install ----------
 function renderInstall() {
   const repo = repoUrl();
-  const slug = repo ? repo.replace('https://github.com/', '') : '<github-user>/UI-KIT';
+  const slug = repo ? repo.replace('https://github.com/', '') : 'bodi4ka1488/ui-kit';
   $('#install-cmd').textContent = `/plugin marketplace add ${slug}\n/plugin install ui-kit@ui-kit`;
   for (const pre of document.querySelectorAll('[data-copy]')) {
     pre.append(h('button', { type: 'button', class: 'btn btn--ghost', onclick: () => copy($('code', pre).textContent, 'Команди скопійовано') }, 'Копіювати'));

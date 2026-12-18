@@ -18,7 +18,7 @@
 У Claude Code в будь-якому проєкті:
 
 ```
-/plugin marketplace add <github-user>/UI-KIT
+/plugin marketplace add bodi4ka1488/ui-kit
 /plugin install ui-kit@ui-kit
 ```
 
@@ -29,7 +29,7 @@
 ```json
 {
   "extraKnownMarketplaces": {
-    "ui-kit": { "source": { "source": "github", "repo": "<github-user>/UI-KIT" } }
+    "ui-kit": { "source": { "source": "github", "repo": "bodi4ka1488/ui-kit" } }
   },
   "enabledPlugins": { "ui-kit@ui-kit": true }
 }

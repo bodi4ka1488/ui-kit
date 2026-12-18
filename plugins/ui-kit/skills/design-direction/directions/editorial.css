@@ -1,0 +1,19 @@
+/* UI-KIT direction: Editorial (Редакційний). Згенеровано з data/directions.json. */
+@import url("https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Source+Serif+4:wght@400;500;600;700&display=swap");
+:root {
+  --font-display: "Libre Caslon Display", Georgia, serif;
+  --font-body: "Source Serif 4", system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-display-weight: 400;
+  --type-ratio: 1.333;
+  --color-bg: #FBFAF7;
+  --color-surface: #FFFFFF;
+  --color-text: #141414;
+  --color-muted: #5C5A55;
+  --color-accent: #B3261E;
+  --color-accent-contrast: #FFFFFF;
+  --color-border: #DAD6CE;
+  --radius-base: 0px;
+  --shadow-base: none;
+  /* density: regular */
+}

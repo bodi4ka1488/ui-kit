@@ -1,0 +1,19 @@
+/* UI-KIT direction: Soft Minimal (М'який мінімалізм (скандинавський)). Згенеровано з data/directions.json. */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Karla:wght@400;500;600;700&display=swap");
+:root {
+  --font-display: "Manrope", Georgia, serif;
+  --font-body: "Karla", system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-display-weight: 700;
+  --type-ratio: 1.2;
+  --color-bg: #F4F5F2;
+  --color-surface: #FFFFFF;
+  --color-text: #1F2421;
+  --color-muted: #5E6660;
+  --color-accent: #2F5D50;
+  --color-accent-contrast: #FFFFFF;
+  --color-border: #DDE1DB;
+  --radius-base: 12px;
+  --shadow-base: 0 1px 2px rgba(31,36,33,0.06), 0 8px 24px rgba(31,36,33,0.06);
+  /* density: airy */
+}

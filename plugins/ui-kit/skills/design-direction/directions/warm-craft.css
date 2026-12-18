@@ -1,0 +1,19 @@
+/* UI-KIT direction: Warm Craft (Теплий крафтовий). Згенеровано з data/directions.json. */
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap");
+:root {
+  --font-display: "Young Serif", Georgia, serif;
+  --font-body: "Figtree", system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-display-weight: 400;
+  --type-ratio: 1.25;
+  --color-bg: #F2EFE9;
+  --color-surface: #FFFDF8;
+  --color-text: #2B2620;
+  --color-muted: #6A6157;
+  --color-accent: #4B5320;
+  --color-accent-contrast: #FFFFFF;
+  --color-border: #D8D0C2;
+  --radius-base: 6px;
+  --shadow-base: none;
+  /* density: regular */
+}

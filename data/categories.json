@@ -1,0 +1,11 @@
+[
+  { "id": "spacing",        "prefix": "SP", "title": "Відступи",             "summary": "Базова одиниця, шкала spacing, padding/gap, ритм секцій." },
+  { "id": "layout",         "prefix": "LG", "title": "Сітка й layout",       "summary": "Колонки, gutters, breakpoints, ширини контейнерів, вирівнювання." },
+  { "id": "typography",     "prefix": "TY", "title": "Типографіка",          "summary": "Type scale, line-height, measure, пари шрифтів, ієрархія." },
+  { "id": "color",          "prefix": "CO", "title": "Колір і контраст",     "summary": "WCAG-контраст, semantic tokens, палітри, dark mode." },
+  { "id": "components",     "prefix": "CM", "title": "Компоненти й стани",   "summary": "Розміри, target size, кнопки, форми, radius, elevation, стани." },
+  { "id": "motion",         "prefix": "MO", "title": "Motion",               "summary": "Тривалості, easing, reduced motion, що анімувати." },
+  { "id": "accessibility",  "prefix": "AC", "title": "Доступність",          "summary": "Семантика, фокус, клавіатура, alt, reflow, zoom." },
+  { "id": "anti-ai-slop",   "prefix": "AS", "title": "Анти-AI-slop",         "summary": "Ознаки шаблонного «AI-дизайну» і що робити замість них." },
+  { "id": "figma-workflow", "prefix": "FG", "title": "Figma-підхід",         "summary": "Frames, Auto Layout → flex, Variables → tokens, Components → компоненти." }
+]

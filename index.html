@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI-KIT — стандарти дизайну</title>
+  <meta name="description" content="Відкрита таблиця дизайн-стандартів і скілів Claude Code: відступи, сітка, типографіка, колір, компоненти, motion, доступність, анти-AI-slop.">
+  <!-- Адреса GitHub-репозиторію для посилань «Додати правило». На github.io визначається автоматично. -->
+  <meta name="repo" content="">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="plugins/ui-kit/skills/ui-standards/assets/tokens.css">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до змісту</a>
+
+  <header class="masthead">
+    <div class="wrap masthead__inner">
+      <h1 class="masthead__title">UI-KIT: стандарти дизайну без&nbsp;AI-slop</h1>
+      <p class="masthead__lede">Одна таблиця правил для всіх проєктів: відступи, сітка, типографіка, колір, компоненти, motion і доступність. Кожне правило має конкретне значення, відповідник у&nbsp;Figma, приклад коду і джерело.</p>
+      <dl class="stats" id="stats" aria-live="polite"></dl>
+    </div>
+    <nav class="wrap tabs" role="tablist" aria-label="Розділи">
+      <button class="tab" role="tab" id="tab-rules" aria-controls="view-rules" aria-selected="true" data-view="rules">Правила</button>
+      <button class="tab" role="tab" id="tab-directions" aria-controls="view-directions" aria-selected="false" data-view="directions" tabindex="-1">Напрями</button>
+      <button class="tab" role="tab" id="tab-tokens" aria-controls="view-tokens" aria-selected="false" data-view="tokens" tabindex="-1">Токени</button>
+      <button class="tab" role="tab" id="tab-install" aria-controls="view-install" aria-selected="false" data-view="install" tabindex="-1">Підключення</button>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <!-- ПРАВИЛА -->
+    <section id="view-rules" role="tabpanel" aria-labelledby="tab-rules" class="view">
+      <div class="rules-layout">
+        <aside class="sidebar" aria-label="Категорії">
+          <h2 class="sidebar__title">Категорії</h2>
+          <ul class="cat-list" id="cat-list"></ul>
+        </aside>
+        <div class="rules-main">
+          <div class="toolbar">
+            <label class="field">
+              <span class="field__label">Пошук</span>
+              <input type="search" id="search" class="input" placeholder="напр. line-height, 44, focus" autocomplete="off">
+            </label>
+            <fieldset class="segmented" id="severity">
+              <legend class="field__label">Severity</legend>
+              <div class="segmented-row">
+                <label><input type="radio" name="sev" value="all" checked><span>Усі</span></label>
+                <label><input type="radio" name="sev" value="must"><span>Must</span></label>
+                <label><input type="radio" name="sev" value="should"><span>Should</span></label>
+                <label><input type="radio" name="sev" value="avoid"><span>Avoid</span></label>
+              </div>
+            </fieldset>
+          </div>
+          <p class="result-count" id="result-count" aria-live="polite"></p>
+          <div class="rules-head" aria-hidden="true">
+            <span>ID</span><span>Правило</span><span>Значення</span><span>Рівень</span>
+          </div>
+          <div id="rules" class="rules"></div>
+          <p class="empty" id="rules-empty" hidden>Нічого не знайдено. Змініть запит або скиньте фільтр категорії.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- НАПРЯМИ -->
+    <section id="view-directions" role="tabpanel" aria-labelledby="tab-directions" class="view" hidden>
+      <div class="view__intro">
+        <h2>Дизайн-напрями</h2>
+        <p>Оберіть один напрям на проєкт, перш ніж верстати. Скіл <code>design-direction</code> підключає його токени й записує вибір у <code>DESIGN.md</code>. Кожну картку зверстано шрифтами й кольорами свого напряму.</p>
+      </div>
+      <div id="directions-grid" class="directions"></div>
+    </section>
+
+    <!-- ТОКЕНИ -->
+    <section id="view-tokens" role="tabpanel" aria-labelledby="tab-tokens" class="view" hidden>
+      <div class="view__intro">
+        <h2>Базові токени</h2>
+        <p>Спільні для всіх напрямів. Файл для проєкту: <code>plugins/ui-kit/skills/ui-standards/assets/tokens.css</code>. Джерело: <code>data/tokens.json</code>.</p>
+      </div>
+      <div id="tokens-list" class="tokens"></div>
+    </section>
+
+    <!-- ПІДКЛЮЧЕННЯ -->
+    <section id="view-install" role="tabpanel" aria-labelledby="tab-install" class="view" hidden>
+      <div class="prose">
+        <h2>Підключення в проєкт</h2>
+        <p>Репозиторій UI-KIT — це marketplace плагінів Claude Code. У будь-якому проєкті виконайте в Claude Code:</p>
+        <pre class="code" data-copy><code id="install-cmd">/plugin marketplace add &lt;github-user&gt;/UI-KIT
+/plugin install ui-kit@ui-kit</code></pre>
+        <p>Після цього Claude сам застосовує чотири скіли:</p>
+        <dl class="skills">
+          <dt><code>design-direction</code></dt><dd>на старті проєкту обирає напрям, підключає токени, створює <code>DESIGN.md</code>;</dd>
+          <dt><code>figma-layout</code></dt><dd>верстає як макет: дерево frames, Auto Layout → flex/grid, лише токени;</dd>
+          <dt><code>ui-standards</code></dt><dd>тримає всі правила з цієї таблиці під час роботи;</dd>
+          <dt><code>design-review</code></dt><dd>перевіряє результат: сканер коду і чекліст.</dd>
+        </dl>
+        <p>Коли таблиця в репозиторії оновилася, підтягніть зміни: <code>/plugin marketplace update ui-kit</code>.</p>
+
+        <h2>Додати правило</h2>
+        <ol>
+          <li>Додайте об'єкт у <code>data/rules.json</code> (формат описано в <code>CONTRIBUTING.md</code>). ID: префікс категорії + наступний номер, напр. <code>SP-031</code>.</li>
+          <li>Запустіть <code>node scripts/build.mjs</code>: скрипт перевірить дані й оновить файли скілів.</li>
+          <li>Закомітьте. Ця сторінка і плагін оновляться з репозиторію.</li>
+        </ol>
+        <p class="repo-links" id="repo-links"></p>
+
+        <h2>Додати скіл</h2>
+        <p>Створіть папку <code>plugins/ui-kit/skills/&lt;назва&gt;/</code> з файлом <code>SKILL.md</code> (frontmatter <code>name</code> і <code>description</code>, далі інструкції). Підвищіть <code>version</code> у <code>plugin.json</code>, щоб проєкти отримали оновлення.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>Дані: <code>data/*.json</code>. Сторінка зверстана за правилами цієї ж таблиці.</p>
+    </div>
+  </footer>
+
+  <template id="rule-tpl">
+    <details class="rule">
+      <summary class="rule__row">
+        <span class="rule__id"></span>
+        <span class="rule__text"></span>
+        <span class="rule__value"></span>
+        <span class="sev"></span>
+      </summary>
+      <div class="rule__body">
+        <dl class="rule__facts">
+          <dt>Значення</dt><dd data-f="value"></dd>
+          <dt>Чому</dt><dd data-f="why"></dd>
+          <dt>Figma</dt><dd data-f="figma"></dd>
+          <dt>Код</dt><dd><pre class="code code--inline"><code data-f="css"></code></pre></dd>
+          <dt>Джерела</dt><dd data-f="sources"></dd>
+          <dt>Теги</dt><dd data-f="tags"></dd>
+        </dl>
+        <div class="rule__actions">
+          <button type="button" class="btn btn--ghost" data-act="link">Копіювати посилання</button>
+          <button type="button" class="btn btn--ghost" data-act="md">Копіювати як Markdown</button>
+        </div>
+      </div>
+    </details>
+  </template>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/app.js" type="module"></script>
+</body>
+</html>

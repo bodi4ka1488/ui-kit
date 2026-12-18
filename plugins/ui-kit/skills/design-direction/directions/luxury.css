@@ -1,0 +1,19 @@
+/* UI-KIT direction: Luxury High-Contrast (Люкс високого контрасту). Згенеровано з data/directions.json. */
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Jost:wght@400;500;600;700&display=swap");
+:root {
+  --font-display: "Bodoni Moda", Georgia, serif;
+  --font-body: "Jost", system-ui, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-display-weight: 500;
+  --type-ratio: 1.414;
+  --color-bg: #FAF8F5;
+  --color-surface: #FFFFFF;
+  --color-text: #0A0A0A;
+  --color-muted: #66615B;
+  --color-accent: #6B1E2E;
+  --color-accent-contrast: #FFFFFF;
+  --color-border: #E4DED6;
+  --radius-base: 0px;
+  --shadow-base: none;
+  /* density: airy */
+}

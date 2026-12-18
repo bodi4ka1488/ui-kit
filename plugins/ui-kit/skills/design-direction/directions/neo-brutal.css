@@ -1,0 +1,19 @@
+/* UI-KIT direction: Playful Neo-Brutal (Грайливий необруталізм). Згенеровано з data/directions.json. */
+@import url("https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
+:root {
+  --font-display: "Bricolage Grotesque", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+  --font-display-weight: 700;
+  --type-ratio: 1.333;
+  --color-bg: #FFF4D6;
+  --color-surface: #FFFFFF;
+  --color-text: #111111;
+  --color-muted: #4A4A4A;
+  --color-accent: #FF6B9E;
+  --color-accent-contrast: #111111;
+  --color-border: #111111;
+  --radius-base: 8px;
+  --shadow-base: 4px 4px 0 #111111;
+  /* density: regular */
+}

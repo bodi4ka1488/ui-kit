@@ -1,0 +1,19 @@
+/* UI-KIT direction: Technical / Developer (Технічний (для розробників)). Згенеровано з data/directions.json. */
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap");
+:root {
+  --font-display: "JetBrains Mono", Georgia, serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --font-display-weight: 700;
+  --type-ratio: 1.2;
+  --color-bg: #0F1720;
+  --color-surface: #16212C;
+  --color-text: #E6EDF3;
+  --color-muted: #9AA8B5;
+  --color-accent: #FFB000;
+  --color-accent-contrast: #0F1720;
+  --color-border: #2A3A4A;
+  --radius-base: 4px;
+  --shadow-base: none;
+  /* density: compact */
+}

@@ -1,0 +1,7 @@
+{
+  "name": "ui-kit",
+  "version": "0.1.0",
+  "description": "Дизайн-стандарти UI-KIT як скіли Claude Code: правила, токени, дизайн-напрями, Figma-підхід до верстки і аудит.",
+  "author": { "name": "UI-KIT" },
+  "keywords": ["design-system", "ui", "tokens", "accessibility", "figma"]
+}
